@@ -4,7 +4,7 @@ export default function HeaderCabinet() {
     return(
         <header className="cabinet-header">
             <div className="cabinet-header-container">
-                <h1 className="cabinet-title">Заглушка</h1>
+                <h1 className="cabinet-title">Личный кабинет</h1>
 
                 <div>
                     <img 

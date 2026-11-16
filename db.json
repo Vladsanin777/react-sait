@@ -54,6 +54,12 @@
       "desc": "FSDEF",
       "price": "2000",
       "id": "X2-zGCZg-gM"
+    },
+    {
+      "title": "123",
+      "desc": "5rwe",
+      "price": "100",
+      "id": "iWZBXX5q-jg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
