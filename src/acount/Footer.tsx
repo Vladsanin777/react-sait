@@ -1,6 +1,4 @@
-import './Pages.css';
-
-export default function FooterCabinet() {
+function FooterAcount() {
     return(
         <div>
             <footer className="cabinet-footer">
@@ -10,5 +8,7 @@ export default function FooterCabinet() {
             </a>
             </footer>
         </div>
-    );
+    )
 }
+
+export default FooterAcount

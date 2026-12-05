@@ -1,5 +1,56 @@
 form.registration {
-    position: absolute;
-    justify-self: center;
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    width: clamp(300px, 40%, 600px);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #2e2d2b;
+    padding: 40px;
+    border-radius: 30px;
+    gap: 20px;
+    z-index: 2;
+    box-shadow: 0 0 0 100dvmax rgba(0, 0, 0, 0.6);
+}
+
+main.registration {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1.registration {
+    color: white;
     align-self: center;
+    margin: 0px;
+}
+
+input.registration {
+    background-color: #4f4d48;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    color: white;
+}
+
+input.registration::placeholder {
+    opacity: 0.6;
+}
+
+footer.registration {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+button.registration {
+    background-color: #4f4d48;
+    border-radius: 8px;
+    font-size: 20px;
+    border: none;
+    color: white;
+    display: inline-block;
+    flex: 1;
 }

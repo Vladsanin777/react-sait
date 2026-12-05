@@ -1,9 +1,9 @@
-import React from "react"
-
-export default function Footer() {
+function Footer() {
     return (
         <footer>
             Ваши данные защищены
         </footer>
     )
 }
+
+export default Footer
