@@ -1,11 +1,5 @@
 @import url(https://fonts-online.ru/fonts/montserrat);
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     background-color: #cbf7f4;
     color: #222;
@@ -15,6 +9,8 @@ body {
 }
 
 .wrapper {
+    display: flex;
+    flex-direction: column;
     width: 90%;
     max-width: 1280px;
     margin: 50px auto;

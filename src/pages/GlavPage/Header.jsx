@@ -1,7 +1,7 @@
-import React from 'react'
-import { Link } from 'react-router-dom';
+import { useRegistrationShow } from "#auth/RegistrationToggle.jsx"
 
 export default function Header() {
+    const show = useRegistrationShow()
     return (
         <header>
             <div>
@@ -25,7 +25,9 @@ export default function Header() {
                             🌎Главная страница
                         </a>
                     </li>
-                    <li>🔍Поиск</li>
+                    <li>
+                        <button onClick={show}> Авторизация </button>
+                    </li>
                 </ul>
             </div>
             <div className='Presentation'></div>

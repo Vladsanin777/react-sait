@@ -1,30 +1,29 @@
-/* Стили для кнопки в хедере кабинета */
 footer.cabinet-footer .nav-button-cabinet {
-    background-color: #2563eb !important; /* Синий цвет */
-    color: white !important;
-    border: none !important;
-    border-radius: 8px !important;
-    padding: 8px 16px !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    cursor: pointer !important;
-    transition: 0.3s !important;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
     text-decoration: none;
     display: inline-block;
 }
 
 footer.cabinet-footer .nav-button-cabinet:hover {
-    background-color: #1d4ed8 !important;
-    transform: scale(1.05) !important;
+    background-color: #1d4ed8;
+    transform: scale(1.05);
 }
 
 footer.cabinet-footer .nav-button-cabinet:active {
-    transform: scale(0.97) !important;
+    transform: scale(0.97);
 }
 
 h1.cabinet-title {
-    padding-top: 10px !important;
-    padding-left: 500px !important;
+    padding-top: 10px;
+    padding-left: 500px;
 }
 
 .cabinet-image {
